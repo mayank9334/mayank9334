@@ -1,9 +1,9 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+mayank9334+%F0%9F%91%8B;Full-Stack+Developer;Open-Source+Builder;Lifelong+Learner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+mayank+%F0%9F%91%8B;Full-Stack+Developer;Open-Source+Builder;Lifelong+Learner" alt="Typing SVG" />
 </div>
 
-<h1 align="center">👨‍💻 Welcome to the Best Coder Family</h1>
+<h1 align="center">👨‍💻 Welcome to mayank's profile😊</h1>
 
 <p align="center">
   <a href="https://github.com/mayank9334">
@@ -18,13 +18,14 @@
 ## 🚀 About Me
 - 🔭 Building useful, scalable, and elegant software
 - 🌱 Continuously learning new technologies
+- 🦾  Learning • Building • Exploring AI & Emerging Technologies 🚀
 - 🤝 Open to collaboration and open-source contributions
 - 🧠 Believe in: **Code. Build. Learn. Repeat.**
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,java,cpp,mongodb,mysql,git,docker,linux,vscode&perline=8" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,ts,react,nextjs,nodejs,express,python,java,cpp,mongodb,mysql,git,github,docker,linux,colab,vscode&perline=8" />
 </p>
 
 ## 📊 GitHub Statistics
