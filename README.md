@@ -1,6 +1,6 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+mayank+%F0%9F%91%8B;Full-Stack+Developer;Open-Source+Builder;Lifelong+Learner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+mayank+%F0%9F%91%8B;frontend+Developer;Open-Source+Builder;Lifelong+Learner" alt="Typing SVG" />
 </div>
 
 <h1 align="center">👨‍💻 Welcome to mayank's profile😊</h1>
@@ -55,6 +55,11 @@
   <a href="https://github.com/mayank9334">
     <img src="https://img.shields.io/badge/GitHub-mayank9334-181717?style=for-the-badge&logo=github"/>
   </a>
+
+ <a href="www.linkedin.com/in/mayank-kumar-1abb62256">
+   <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+
 </p>
 
-<h3 align="center">⭐ From mayank9334 — Member of the Best Coder Family ⭐</h3>
+<h3 align="center">⭐ From mayank9334 — Member of the Coder Family ⭐</h3>
