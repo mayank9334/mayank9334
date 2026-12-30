@@ -58,6 +58,10 @@
 </p>
 
 <p align="center">
+  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-mayankkumar4856071@gmail.com)
+ </p> 
+
+<p align="center">
  <a href="https://www.linkedin.com/in/mayank-kumar-1abb62256/">
    <img src="https://shields.io" alt="LinkedIn"/>
   </a>
