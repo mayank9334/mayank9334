@@ -55,11 +55,12 @@
   <a href="https://github.com/mayank9334">
     <img src="https://img.shields.io/badge/GitHub-mayank9334-181717?style=for-the-badge&logo=github"/>
   </a>
+</p>
 
+<p align="center">
  <a href="www.linkedin.com/in/mayank-kumar-1abb62256">
-   <img src="https://shields.io" alt="LinkedIn" />
+   <img src="https://shields.io" alt="LinkedIn"/>
   </a>
-
 </p>
 
 <h3 align="center">⭐ From mayank9334 — Member of the Coder Family ⭐</h3>
