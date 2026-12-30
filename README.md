@@ -58,7 +58,7 @@
 </p>
 
 <p align="center">
- <a href="www.linkedin.com/in/mayank-kumar-1abb62256">
+ <a href="https://www.linkedin.com/in/mayank-kumar-1abb62256/">
    <img src="https://shields.io" alt="LinkedIn"/>
   </a>
 </p>
